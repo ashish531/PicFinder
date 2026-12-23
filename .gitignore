@@ -1,0 +1,29 @@
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Frontend dependencies and builds
+**/node_modules/
+**/dist/
+
+# Private project data
+backend/test_photos/
+backend/drive_indexes/
+backend/my_selfie*.jpg
+backend/my_selfie*.JPG
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# VS Code settings
+.vscode/
